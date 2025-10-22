@@ -1,0 +1,48 @@
+# Unreal Engine typical gitignore
+
+# Build and intermediate folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Visual Studio / Rider
+.vscode/
+.vs/
+.idea/
+*.sln
+*.sdf
+*.suo
+*.opensdf
+*.VC.db
+*.VC.VC.opendb
+*.ipch
+*.pdb
+*.obj
+*.idb
+*.log
+*.tlog
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Unreal auto-generated
+*.generated.*
+*.target
+*.Build.cs
+*.user
+*.userprefs
+*.vsconfig
+
+# Crash and temporary files
+*.tmp
+*.bak
+*.old
+*.orig
+
+# Large binary assets (optional for Git LFS)
+# Uncomment if using Git LFS
+# *.uasset
+# *.umap
